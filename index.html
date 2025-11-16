@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Plant Diagnosis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Diagnose plant diseases with AI-powered image analysis</h1>
+  <p>Upload a clear image of your plant for instant diagnosis and treatment recommendations</p>
+
+  <div class="container">
+    
+    <div class="upload-section">
+      <div id="imagePreview" class="image-box">
+        <p>No image uploaded</p>
+      </div>
+
+      <input type="file" id="upload" accept="image/*" onchange="previewImage(event)" />
+
+      <button id="diagnoseBtn" onclick="analyze()">Diagnose</button>
+    </div>
+
+    <div class="history-box">
+      <h3>🕒 Analysis History</h3>
+      <div id="result">No analyses yet. Start by uploading a plant image.</div>
+    </div>
+
+  </div>
+
+  <!-- Dataset file added -->
+  <script src="dataset.js"></script>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
